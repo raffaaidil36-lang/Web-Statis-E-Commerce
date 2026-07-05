@@ -1,0 +1,234 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+body {
+    background-color: #f8f8f8;
+}
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* Header */
+header {
+    background-color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    box-shadow: 0 0 5px 3px rgba(0, 0, 0, 0.3);
+    height: 70px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+}
+
+header .logo {
+    text-decoration: none;
+    color: #242424;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+header nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1.3rem;
+    list-style: none;
+}
+header nav ul li a {
+    text-decoration: none;
+    color: #242424;
+    padding-bottom: 3px;
+}
+header nav ul li a:hover {
+    border-bottom: 2px solid #242424;
+    opacity: 0.8;
+}
+
+header .nav-icon {
+    display: flex;
+    float: row;
+    gap: 1rem;
+}
+header .nav-icon i:hover {
+    opacity: 0.6;
+    cursor: pointer;
+}
+/* Header */
+
+/* Hero */
+.hero {
+    padding: 7rem 0 5rem;
+}
+.hero-layout {
+    background: linear-gradient(135deg, rgba(99, 96, 96, 0.667) 0%, rgba(101, 98, 98, 0.455));
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: .5rem;
+}
+.hero-layout h1 {
+    color: #fff;
+    font-size: 3rem;
+    text-transform: uppercase;
+    text-shadow: 1px 2px 3px #242424;
+}
+.hero-layout p {
+    width: 700px;
+    text-align: center;
+    line-height: 1.6;
+    color: #ffffffc8;
+    margin: .8rem 0;
+}
+.hero-layout .btn-hero {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+.btn-hero .shop {
+    text-decoration: none;
+    background-color: #fff;
+    color: #242424;
+    padding: .7rem 1.4rem;
+    border-radius: 20px;
+    border: 1px solid #fff;
+}
+.btn-hero .shop:hover {
+    opacity: 0.8;
+}
+.btn-hero .explore {
+    text-decoration: none;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: .7rem 1.4rem;
+    border-radius: 20px;
+}
+.btn-hero .explore:hover {
+    border-color: #242424;
+    background-color: #242424;
+    color: #fff;
+}
+/* Hero */
+
+/* Features */
+.features {
+    padding: 0 0 5rem;
+}
+.features-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+.features-card i {
+    font-size: 1.7rem;
+}
+.features-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: .5rem;
+}
+/* Features */
+
+/* Product */
+.product {
+    padding: 0 0 5rem;
+}
+.product h2 {
+    text-align: left;
+    font-size: 2rem;
+    color: #242424;
+    margin-bottom: 2rem;
+}
+
+.product .product-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    justify-content: space-between;
+}
+
+.product .product-card {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    /* border: 5px solid red; */
+}
+
+.product .product-image img{
+    box-shadow: 1px 2px 5px 2px rgba(0, 0, 0, 0.1);
+    display: block;
+    border-radius: .5rem;
+    width: 100%;
+    height: 300px;
+}
+
+.product .product-card p {
+    font-size: 14px;
+}
+
+/* Product */
+
+/* Categories */
+.categories {
+    padding: 0 0 5rem;
+    text-align: center;
+}
+
+.categories h2, p {
+    margin: 1rem 0;
+}
+
+.categories .categories-layout {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+.categories .categories-card {
+    /* border: 1px solid red; */
+    position: relative;
+}
+.categories .categories-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: .5rem;
+}
+.categories .categories-card a {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #000;
+    padding: 10px 25px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+}
+.categories .categories-card a:hover {
+    opacity: 0.7;
+}
+/* Categories */
+
+/* Footer */
+footer {
+    background-color: rgb(101, 98, 98);
+    height: 60px;
+    border-top: 1px solid #ddd;
+}
+footer h5 {
+    text-align: center;
+    line-height: 50px;
+    color: #fff;
+    font-size: 1rem;
+}
+/* Footer */
