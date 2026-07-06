@@ -4,7 +4,15 @@
     box-sizing: border-box;
     font-family: "Inter", sans-serif;
 }
+/* Menyembunyikan Scrollbar di Chrome, Safari, dan Opera */
+body::-webkit-scrollbar {
+    display: none;
+}
 body {
+    /* Menyembunyikan Scrollbar di Firefox & IE/Edge */
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    
     background-color: #f8f8f8;
 }
 .container {
@@ -25,7 +33,7 @@ header {
     position: fixed;
     left: 0;
     top: 0;
-    width: 100%;
+    width: 100vw;
 }
 
 header .logo {
